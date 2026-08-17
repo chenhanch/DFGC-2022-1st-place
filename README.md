@@ -1,3 +1,5 @@
+
+
 # [DFGC2022](https://codalab.lisn.upsaclay.fr/competitions/3523#learn_the_details-overview) Detection Solution
 
 This repo provides an solution for the DeepFake Game Competition (DFGC) @ IJCB 2022 Detection track. Our solution achieve the 1st in the final phase of the DFGC Detection track. The ranking can be seen [here](https://codalab.lisn.upsaclay.fr/competitions/3523#learn_the_details-evaluation)
@@ -26,7 +28,7 @@ Team members:
 
 - **Data processing**：A face detector MTCNN is used to crop the face images from video frame (enlarged the face region by a factor of 1.3). Resize the input shape to (3,384,384).
 
-- **Training losses**：BCELoss
+- **Training losses**：CrossEntropyLoss
 
 - **The dataset used for training**：FF++(c23 and c40)[1]/(DeepFake、Face2Face、FaceSwap、FaceShifter、NeuralTextures)、FF++(c23)/HifiFace[2]、UADFV[3]、DF-TIMIT[4]、DeeperForensics-1.0[5]、DeepFakeDection(c23 and c40)[6]、Celeb-DF[7]、WildDeepfake[8]、DFDC[9]
 
@@ -97,5 +99,3 @@ facenet-pytorch==2.5.0
 torch==1.9.0
 dlib==19.21.1
 ```
-
-
